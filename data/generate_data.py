@@ -28,6 +28,7 @@ def generate_data(num_rows: int) -> List[SalesData]:
 def save_to_csv(data: List[SalesData], filename: str):
     df = pd.DataFrame([{"Region": d.region, "Revenue": d.revenue, "Product": d.product} for d in data])
     df.to_csv(filename, index=False)
+# Updated - v2.1.8
 
 if __name__ == "__main__":
     num_rows = 1000
