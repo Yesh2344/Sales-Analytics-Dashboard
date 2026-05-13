@@ -10,6 +10,7 @@ from config import Config
 @dataclass
 class SalesData:
     region: str
+# Updated - v1.1.3
     revenue: float
     product: str
 
