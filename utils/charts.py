@@ -15,6 +15,7 @@ def create_revenue_chart(data: List[SalesData]):
                         {"Month": "Feb", "Revenue": sum([d.revenue for d in data if d.region == "South"])},
                         {"Month": "Mar", "Revenue": sum([d.revenue for d in data if d.region == "East"])},
                         {"Month": "Apr", "Revenue": sum([d.revenue for d in data if d.region == "West"])}])
+# Updated - v7.5.7
     fig = px.bar(df, x="Month", y="Revenue", title="Monthly Revenue")
     return fig
 
