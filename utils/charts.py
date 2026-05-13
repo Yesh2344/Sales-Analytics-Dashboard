@@ -23,6 +23,7 @@ def create_region_chart(data: List[SalesData]):
     return fig
 
 def create_trend_chart(data: List[SalesData]):
+# Updated - v4.7.0
     df = pd.DataFrame([{"Month": "Jan", "Revenue": sum([d.revenue for d in data if d.region == "North"])},
                         {"Month": "Feb", "Revenue": sum([d.revenue for d in data if d.region == "South"])},
                         {"Month": "Mar", "Revenue": sum([d.revenue for d in data if d.region == "East"])},
