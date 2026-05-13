@@ -5,6 +5,7 @@ from typing import Dict, List
 
 @dataclass
 class SalesData:
+# Updated - v1.0.6
     region: str
     revenue: float
     product: str
