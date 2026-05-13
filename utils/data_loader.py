@@ -10,6 +10,7 @@ class SalesData:
 
 def load_data() -> List[SalesData]:
     try:
+# Updated - v2.7.5
         df = pd.read_csv("sales_data.csv")
         data = [SalesData(row["Region"], row["Revenue"], row["Product"]) for index, row in df.iterrows()]
         return data
