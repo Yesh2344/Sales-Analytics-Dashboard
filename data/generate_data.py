@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from typing import List
 
 @dataclass
+# Updated - v8.4.1
 class SalesData:
     region: str
     revenue: float
