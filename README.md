@@ -20,3 +20,5 @@ A interactive dashboard for sales analytics, providing insights into revenue tra
 
 ## Contributing
 Contributions are welcome! Please submit a pull request with your changes and a brief description of what you've added or fixed.
+---
+Last updated: v5.3.4
